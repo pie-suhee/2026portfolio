@@ -30,11 +30,6 @@ const projectData = [
     alt: "학습게임"
   },
   {
-    href: "https://pie-suhee.github.io/portfolio/wj_math/%EC%96%91%EC%82%B02/6/2_6_6/INDEX2.HTML",
-    img: "./img/thumbnail/wj_math_2.png",
-    alt: "개념익히기"
-  },
-  {
     href: "https://pie-suhee.github.io/portfolio/wj_math/%EC%96%91%EC%82%B02/6/2_6_6/INDEX3.HTML",
     img: "./img/thumbnail/wj_math_3.png",
     alt: "확인문제"
